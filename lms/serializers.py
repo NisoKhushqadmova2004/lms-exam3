@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import *
+from .models import Category, Course, Topic, VideoLesson, PurchasedCourse
 
 
 class CategorySerializer(serializers.ModelSerializer):
@@ -8,25 +8,46 @@ class CategorySerializer(serializers.ModelSerializer):
         fields = '__all__'
 
 
+class VideoLessonSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = VideoLesson
+        fields = '__all__'
+
+
+class TopicSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Topic
+        fields = '__all__'
+
+
 class CourseSerializer(serializers.ModelSerializer):
-    author = serializers.ReadOnlyField(source='author.username')
-    status = serializers.ReadOnlyField()
+    topics = TopicSerializer(many=True, read_only=True)
+    category_name = serializers.CharField(source='category.name',read_only=True)
+    author_name = serializers.CharField(source='author.username',read_only=True)
 
     class Meta:
         model = Course
-        fields = '__all__'
+        fields = [
+            'id',
+            'title',
+            'description',
+            'category',
+            'category_name',
+            'author',
+            'author_name',
+            'author_info',
+            'price',
+            'status',
+            'topics',
+            'created_at'
+        ]
+        read_only_fields = ['author', 'status', 'created_at']
 
 
-class LessonSerializer(serializers.ModelSerializer):
+class PurchasedCourseSerializer(serializers.ModelSerializer):
+    course_title = serializers.CharField(source='course.title',read_only=True)
+
     class Meta:
-        model = Lesson
+        model = PurchasedCourse
         fields = '__all__'
-
-
-class PurchaseSerializer(serializers.ModelSerializer):
-    user = serializers.ReadOnlyField(source='user.username')
-    course = serializers.ReadOnlyField(source='course.title')
-
-    class Meta:
-        model = Purchase
-        fields = '__all__'
+        read_only_fields = ['user', 'price', 'purchased_at']
