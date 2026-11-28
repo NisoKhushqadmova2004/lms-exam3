@@ -1,0 +1,574 @@
+[
+{
+  "model": "sessions.session",
+  "pk": "nmsmhapml066fkonhfm9lpurs2r2atj3",
+  "fields": {
+    "session_data": ".eJxVjEsOgjAUAO_y1qYp5RUKS_eegbxPK6hpEwor490NCQvdzkzmDRPt2zztNa7TojACwuWXMckz5kPog_K9GCl5Wxc2R2JOW82taHxdz_ZvMFOdYQTPQ2iQWJo2sgortoyxS-olYHKi3llC7F2yDQZBJ5J81_eoYQiWBD5fBMg4Xw:1xWv84:uREiOrO8uTz_EDnzNrOypO96-lflIdP3irjyb0QATdc",
+    "expire_date": "2026-12-11T12:32:40.341Z"
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$V6Nfz2ekxtOBgBgeuQUnEq$6dyE9ocz9xJhMFp5zJdCdJcHIKcr3OI2Jpvb3gVNgsE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "nisso",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T08:17:32.483Z",
+    "email": "niso@gmail.com",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$4WgY6bcfSoaOCjCFi34sLu$kGdvWj78Z9wkqasNJ4vqvSyA6bNxFA1TACnp4I0p4zE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "nissso",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T10:25:04.710Z",
+    "email": "nisso@gmail.com",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$hd135boQN3jZlvHMyzerwT$GWM6GFEaLNgeVICnwSpHrMTMLSy2/lg/6Y8e8Ar696E=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "guly",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T10:29:06Z",
+    "email": "gul@gmail.com",
+    "role": "teacher",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$8CHtyDkCY6f6TvRL1UGlrL$6GrDxhLVk8FOrRqC5nwrZD3HcLLH2BIq9Izr/GcXSVM=",
+    "last_login": "2026-11-27T12:32:40.297Z",
+    "is_superuser": true,
+    "username": "niso",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-27T12:32:16.287Z",
+    "email": "nika@gmail.com",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$sWwzy8lP7yzwpJnb6csfEI$6tHe9MPOoUXrNzyCGgux14TxaWdA+KdxdUbHnul4GO0=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student3",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T12:53:14.910Z",
+    "email": "student3@example.com",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$7kErPoUsV1XCahteE3fK0G$9vJidV0WTqfxaM5c+d6b+4gAhR1NHVkYzxwcMKIDGyw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student4",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T13:29:41.106Z",
+    "email": "student4@gmail.com",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$0o9WulZsjJsAsNxOGBJGgW$+8eQzhjvgbk11+FZPO/SMcao9+ybV3sXxBhp/CLFgJg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student5",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T13:34:14Z",
+    "email": "student5@gmail.com",
+    "role": "teacher",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$aXutlkyqmfKc1m8aIf5Cgw$eNarJtdVEvxLV2fX9XqiCkB6qitny8TTQvc/+x6qZ14=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student6",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-28T02:21:40.041Z",
+    "email": "student6@gmail.com",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.balance",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "nissso"
+    ],
+    "amount": "100.00"
+  }
+},
+{
+  "model": "accounts.balance",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "guly"
+    ],
+    "amount": "50.00"
+  }
+},
+{
+  "model": "accounts.balance",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "student3"
+    ],
+    "amount": "100.00"
+  }
+},
+{
+  "model": "accounts.balance",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "student4"
+    ],
+    "amount": "100.00"
+  }
+},
+{
+  "model": "accounts.balance",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "student5"
+    ],
+    "amount": "100.00"
+  }
+},
+{
+  "model": "accounts.balance",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "student6"
+    ],
+    "amount": "30.00"
+  }
+},
+{
+  "model": "accounts.balancetransaction",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "guly"
+    ],
+    "transaction_type": "purchase",
+    "amount": "50.00",
+    "created_at": "2026-11-27T12:43:14.324Z"
+  }
+},
+{
+  "model": "accounts.balancetransaction",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "student6"
+    ],
+    "transaction_type": "purchase",
+    "amount": "70.00",
+    "created_at": "2026-11-28T02:32:16.742Z"
+  }
+},
+{
+  "model": "lms.category",
+  "pk": 1,
+  "fields": {
+    "name": "Python"
+  }
+},
+{
+  "model": "lms.category",
+  "pk": 2,
+  "fields": {
+    "name": "JS"
+  }
+},
+{
+  "model": "lms.category",
+  "pk": 3,
+  "fields": {
+    "name": "C++"
+  }
+},
+{
+  "model": "lms.course",
+  "pk": 1,
+  "fields": {
+    "title": "Python Advanced",
+    "description": "Python course for advanced students",
+    "category": 1,
+    "author": [
+      "guly"
+    ],
+    "author_info": "Python teacher",
+    "price": "70.00",
+    "status": "rejected",
+    "created_at": "2026-11-27T12:38:34.804Z"
+  }
+},
+{
+  "model": "lms.course",
+  "pk": 2,
+  "fields": {
+    "title": "Django Beginner",
+    "description": "Django course for beginners",
+    "category": 1,
+    "author": [
+      "guly"
+    ],
+    "author_info": "Django teacher",
+    "price": "70.00",
+    "status": "approved",
+    "created_at": "2026-11-27T13:00:16.426Z"
+  }
+},
+{
+  "model": "lms.course",
+  "pk": 3,
+  "fields": {
+    "title": "JavaScript Beginner",
+    "description": "JavaScript course for beginners",
+    "category": 2,
+    "author": [
+      "guly"
+    ],
+    "author_info": "JavaScript teacher",
+    "price": "60.00",
+    "status": "approved",
+    "created_at": "2026-11-27T13:01:23.786Z"
+  }
+},
+{
+  "model": "lms.topic",
+  "pk": 1,
+  "fields": {
+    "course": 1,
+    "title": "Python Basics",
+    "description": "Introduction to Python"
+  }
+},
+{
+  "model": "lms.topic",
+  "pk": 2,
+  "fields": {
+    "course": 2,
+    "title": "Django Introduction",
+    "description": "Introduction to Django"
+  }
+},
+{
+  "model": "lms.videolesson",
+  "pk": 1,
+  "fields": {
+    "topic": 1,
+    "title": "Python 1",
+    "video": "videos/пайтон.jpg"
+  }
+},
+{
+  "model": "lms.videolesson",
+  "pk": 2,
+  "fields": {
+    "topic": 2,
+    "title": "Django Lesson 1",
+    "video": "videos/пайтон_54j1rQD.jpg"
+  }
+},
+{
+  "model": "lms.videolesson",
+  "pk": 3,
+  "fields": {
+    "topic": 2,
+    "title": "дарси 2",
+    "video": "videos/пайтон_2.jpg"
+  }
+},
+{
+  "model": "lms.purchasedcourse",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "guly"
+    ],
+    "course": 1,
+    "price": "50.00",
+    "purchased_at": "2026-11-27T12:43:14.322Z"
+  }
+},
+{
+  "model": "lms.purchasedcourse",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "student6"
+    ],
+    "course": 2,
+    "price": "70.00",
+    "purchased_at": "2026-11-28T02:32:16.740Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-11-27T12:33:39.221Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "category"
+    ],
+    "object_id": "1",
+    "object_repr": "Python",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-11-27T12:33:47.951Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "category"
+    ],
+    "object_id": "2",
+    "object_repr": "JS",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-11-27T12:34:05.746Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "category"
+    ],
+    "object_id": "3",
+    "object_repr": "C++",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-11-27T12:45:16.789Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "topic"
+    ],
+    "object_id": "1",
+    "object_repr": "Python Basics",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-11-27T12:49:19.453Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "videolesson"
+    ],
+    "object_id": "1",
+    "object_repr": "Python 1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-11-27T13:00:16.428Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "course"
+    ],
+    "object_id": "2",
+    "object_repr": "Django Beginner",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-11-27T13:01:23.789Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "course"
+    ],
+    "object_id": "3",
+    "object_repr": "JavaScript Beginner",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-11-27T13:21:41.161Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "accounts",
+      "customuser"
+    ],
+    "object_id": "3",
+    "object_repr": "guly",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Role\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-11-27T13:36:06.331Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "accounts",
+      "customuser"
+    ],
+    "object_id": "7",
+    "object_repr": "student5",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Role\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-11-28T02:43:05.272Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "videolesson"
+    ],
+    "object_id": "2",
+    "object_repr": "Django Lesson 1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-11-28T02:50:30.671Z",
+    "user": [
+      "niso"
+    ],
+    "content_type": [
+      "lms",
+      "videolesson"
+    ],
+    "object_id": "3",
+    "object_repr": "дарси 2",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+}
+]

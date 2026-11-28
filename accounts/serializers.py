@@ -8,7 +8,8 @@ class RegisterSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = CustomUser
-        fields = ['id', 'username', 'email', 'password', 'password2']
+        fields = ['id', 'username', 'email', 'password', 'password2', 'role']
+        read_only_fields = ['role']
 
     def validate(self, data):
         if data['password'] != data['password2']:
@@ -36,7 +37,7 @@ class LoginSerializer(serializers.Serializer):
 class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = CustomUser
-        fields = ['id', 'username', 'email']
+        fields = ['id', 'username', 'email', 'role']
 
 
 class BalanceSerializer(serializers.ModelSerializer):
